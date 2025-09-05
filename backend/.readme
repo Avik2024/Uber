@@ -1,0 +1,9 @@
+mongodb  projectname UberBackend
+username = avikmukherjee123
+password = vxkyyuoHMZDBMF2v
+
+users: 
+{
+  "email": "avik@example.com",
+  "password": "test1234"
+}
